@@ -1,0 +1,9 @@
+{
+  "name": "Color",
+  "description": "Change your avatar color.",
+  "main": "index.js",
+  "author": "Sxip",
+  "version": "2.0.0",
+  "type": "Game",
+  "game": "animal-jam-classic"
+}
